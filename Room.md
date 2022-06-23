@@ -17,7 +17,6 @@ The three main components of Room are listed below:
 Represents a table within the database. Room creates a table for each class that has @Entity annotation, the fields in the class correspond to columns in the table. Therefore, the entity classes tend to be small model classes that don’t contain any logic.
 
 ### Entities annotations
-Before we get started with modeling our entities, we need to know some useful annotations and their attributes.
 
 @Entity — every model class with this annotation will have a mapping table in DB
 
@@ -54,8 +53,6 @@ The class that’s annotated with [@Database](https://developer.android.com/trai
 
 ## Repository
 A repository is not actually part of the Room library. It is just considered a best practice in coding when dealing with databases.
-
-Why use a Repository?
 
 A repository manages queries and allows us to use multiple backends. A repository implements the logic for deciding whether to fetch data from a network of to use results cached in the local database.
 
