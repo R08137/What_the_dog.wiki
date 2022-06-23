@@ -8,6 +8,7 @@ The three main components of Room are listed below:
 * The Entity objects that represent the records of the application's database tables. In general, there is one Entity class per table.
 * DAO objects that contain the functions that allow the tables to be manipulated. In general, there is one DAO class per table.
 
+![image](https://user-images.githubusercontent.com/89458518/175337206-126da208-4433-4ff7-bc8a-4adbff61bac0.png)
 
 
 # Source
