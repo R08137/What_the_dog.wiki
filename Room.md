@@ -52,6 +52,7 @@ The class that’s annotated with [@Database](https://developer.android.com/trai
 * Include the list of entities associated with the database within the annotation.
 * Contain an abstract method that has 0 arguments and returns the class that is annotated with [@Dao]
 
+
 # Source
 * [Room android](https://developer.android.com/training/data-storage/room)
 * [Room tuto](https://www.techotopia.com/index.php/An_Android_Room_Database_and_Repository_Tutorial)
