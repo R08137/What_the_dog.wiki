@@ -52,6 +52,12 @@ The class that’s annotated with [@Database](https://developer.android.com/trai
 * Include the list of entities associated with the database within the annotation.
 * Contain an abstract method that has 0 arguments and returns the class that is annotated with [@Dao]
 
+## Repository
+A repository is not actually part of the Room library. It is just considered a best practice in coding when dealing with databases.
+
+Why use a Repository?
+
+A repository manages queries and allows us to use multiple backends. A repository implements the logic for deciding whether to fetch data from a network of to use results cached in the local database.
 
 # Source
 * [Room android](https://developer.android.com/training/data-storage/room)
