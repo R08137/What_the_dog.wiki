@@ -1,6 +1,4 @@
-# Anthony Bouillant
-
-## ROOM
+# ROOM
 
 Room is the official ORM for setting up data persistence in an Android application. This library shines by its efficiency, its simplicity and its caching system.
 
