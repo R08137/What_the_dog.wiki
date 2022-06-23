@@ -16,7 +16,7 @@ The view model is responsible for transforming and organizing the business model
 
 ### Data Binding
 Data Binding is a mechanism that describes the link between a graphical component and a data exposed by the ViewModel.
-#Source
+# Source
 * [codementor](https://www.codementor.io/@khashayaryadmand/mvvm-kotlin-android-wgo5vqnyp)
 * [Muhammad Fawzy](https://muhammadfawzy.github.io/posts/2018/08/mvvm-livedata-koltin/)
 * [section.io](https://www.section.io/engineering-education/implementing-mvvm-architecture-in-android-using-kotlin/)
