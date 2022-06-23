@@ -55,4 +55,4 @@ The class that’s annotated with [@Database](https://developer.android.com/trai
 # Source
 * [Room android](https://developer.android.com/training/data-storage/room)
 * [Room tuto](https://www.techotopia.com/index.php/An_Android_Room_Database_and_Repository_Tutorial)
-* [Room vs sqlLite](https://medium.com/mindorks/using-room-database-android-jetpack-675a89a0e942)
+* [Using Room Database | Android Jetpack](https://medium.com/mindorks/using-room-database-android-jetpack-675a89a0e942)
