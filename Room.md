@@ -2,6 +2,12 @@
 
 Room is the official ORM for setting up data persistence in an Android application. This library shines by its efficiency, its simplicity and its caching system.
 
+Room provides the following benefits:
+
+* Compile-time verification of SQL queries.
+* less boilerplate code.
+* Streamlined database migration paths /Easily integrated with other Architecture
+
 ![image](https://user-images.githubusercontent.com/89458518/175340771-454fd7b1-dadc-437e-bb07-b766ca5eb25c.png)
 
 **Figure 1. Diagram of Room library architecture.**
